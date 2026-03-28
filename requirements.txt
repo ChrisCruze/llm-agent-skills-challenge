@@ -1,0 +1,6 @@
+openai>=1.0.0
+rapidfuzz>=3.0.0
+sentence-transformers>=2.2.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+# asyncio is part of the Python standard library (Python 3.4+), no install needed

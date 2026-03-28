@@ -1,0 +1,42 @@
+[
+  {
+    "raw_descriptor": "SQ *BLUE BOTTLE NYC",
+    "enriched_name": "Blue Bottle Coffee",
+    "enriched_address": "450 W 15th St, New York, NY 10011",
+    "enriched_phone": "+12125550192",
+    "enriched_logo_url": "https://cdn.example.com/logos/blue-bottle.png",
+    "ground_truth_name": "Blue Bottle Coffee"
+  },
+  {
+    "raw_descriptor": "AMZN MKTP US*2X4R8",
+    "enriched_name": "Amazon",
+    "enriched_address": "410 Terry Ave N, Seattle, WA 98109",
+    "enriched_phone": "+12065550100",
+    "enriched_logo_url": "https://cdn.example.com/logos/amazon.png",
+    "ground_truth_name": "Amazon"
+  },
+  {
+    "raw_descriptor": "UBER* TRIP HELP.UBER.COM",
+    "enriched_name": "Uber",
+    "enriched_address": "1455 Market St, San Francisco, CA 94103",
+    "enriched_phone": "+14155550678",
+    "enriched_logo_url": "https://cdn.example.com/logos/uber.png",
+    "ground_truth_name": "Uber"
+  },
+  {
+    "raw_descriptor": "NETFLIX.COM",
+    "enriched_name": "Netflix",
+    "enriched_address": "100 Winchester Circle, Los Gatos, CA 95032",
+    "enriched_phone": "+14085550100",
+    "enriched_logo_url": "https://cdn.example.com/logos/netflix.png",
+    "ground_truth_name": "Netflix"
+  },
+  {
+    "raw_descriptor": "WFM #10481 NEW YORK NY",
+    "enriched_name": "Whole Foods Market",
+    "enriched_address": "250 7th Ave, New York, NY 10001",
+    "enriched_phone": "+12125550300",
+    "enriched_logo_url": "https://cdn.example.com/logos/whole-foods.png",
+    "ground_truth_name": "Whole Foods Market"
+  }
+]
